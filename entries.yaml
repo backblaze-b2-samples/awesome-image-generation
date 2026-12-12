@@ -920,6 +920,17 @@
   b2_integration: ""
   last_verified: 2026-11-19
 
+- name: Revana
+  url: https://revana.si
+  docs_url: https://revana.si/docs
+  description: One REST API key for 60+ image models (Nano Banana Pro, GPT Image 2, Flux, Seedream) plus video, music and chat models. Prepaid per-generation billing with no subscription; failed generations are refunded automatically. Also an MCP server.
+  category: text-to-image-apis
+  sdks:
+    - {language: Python}
+    - {language: JavaScript}
+  b2_integration: ""
+  last_verified: 2026-12-12
+
 - name: fal.ai SDK
   url: https://github.com/fal-ai/fal-js
   docs_url: https://docs.fal.ai
