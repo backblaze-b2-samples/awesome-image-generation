@@ -923,7 +923,7 @@
 - name: Revana
   url: https://revana.si
   docs_url: https://revana.si/docs
-  description: One REST API key for 60+ image models (Nano Banana Pro, GPT Image 2, Flux, Seedream) plus video, music and chat models. Prepaid per-generation billing with no subscription; failed generations are refunded automatically. Also an MCP server.
+  description: One REST API key for 60+ image models (Nano Banana Pro, GPT Image 2, Flux, Seedream) plus video, music and chat models. Prepaid per-generation billing with no subscription; failed generations are refunded automatically. Also an MCP server, and agent skills via npx skills add https://revana.si.
   category: text-to-image-apis
   sdks:
     - {language: Python}
