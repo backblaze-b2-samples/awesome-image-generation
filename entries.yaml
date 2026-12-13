@@ -95,6 +95,14 @@
   b2_integration: ""
   last_verified: 2026-03-01
 
+- name: API.market
+  url: https://api.market/category/image-generation
+  docs_url: https://docs.api.market
+  description: API marketplace with REST and MCP access to text-to-image and image editing models such as FLUX.1 Kontext Pro, Google Nano Banana and HiDream-I1 Fast, called with one API key across models.
+  category: text-to-image-apis
+  b2_integration: ""
+  last_verified: 2026-12-13
+
 - name: Ideogram
   url: https://ideogram.ai
   docs_url: https://developer.ideogram.ai
