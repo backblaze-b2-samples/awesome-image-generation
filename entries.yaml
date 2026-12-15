@@ -289,6 +289,18 @@
   b2_integration: ""
   last_verified: 2026-11-17
 
+
+- name: i2v.ai
+  url: https://i2v.ai
+  docs_url: https://i2v.ai/docs
+  description: Image generation API with an OpenAI-compatible /v1/images/generations endpoint, so existing SDK code works after changing only base_url. Per-image USD pricing with no credit system (GPT Image 2.5 at $0.00715, Nano Banana 2 at $0.0215); also serves text-to-video on one key.
+  category: text-to-image-apis
+  sdks:
+    - {language: Python, url: https://github.com/someone1128/i2v-api-examples}
+    - {language: Node, url: https://github.com/someone1128/i2v-api-examples}
+  b2_integration: ""
+  last_verified: 2026-12-15
+
 # ---------------- Open Source Models ----------------
 - name: VELIN Image API
   url: https://72agi.com
